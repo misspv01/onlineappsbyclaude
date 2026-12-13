@@ -30,6 +30,6 @@ Access can be revoked at any time at [myaccount.google.com/permissions](https://
 
 ## Contact
 
-mohsupriadi@gmail.com
+Use the support email shown on the Google sign-in screen of this app.
 
 [Home](./)
