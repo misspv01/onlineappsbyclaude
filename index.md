@@ -18,4 +18,4 @@ This app is not offered to the public. It is used only with the owner's own Goog
 
 The app accesses Google Tasks data only after the owner signs in with Google and grants permission. Data stays on the owner's computer and is not sold, shared or stored on any external server operated by this app. See the [Privacy Policy](privacy.html) for details.
 
-Contact: mohsupriadi@gmail.com | [Privacy Policy](privacy.html)
+Contact: use the support email shown on the Google sign-in screen of this app. | [Privacy Policy](privacy.html)
